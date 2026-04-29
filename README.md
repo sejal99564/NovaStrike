@@ -1,0 +1,8 @@
+"# NOVA STRIKE" 
+"A production-grade 2D Space Shooter game built in C++ with SFML." 
+"## Features" 
+"- 20 levels with 4 boss encounters (Level 5, 10, 15, 20)" 
+"- Full powerup system (HP, Fire Rate, Spread Shot, Shield)" 
+"- Professional HUD and animated menus" 
+"## Build" 
+"Requires SFML 2.6 and g++ compiler." 
